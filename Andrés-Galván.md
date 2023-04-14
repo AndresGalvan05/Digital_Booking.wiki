@@ -8,7 +8,7 @@ Durante mi formación en la carrera Certified Tech Developer de Digital House pu
 ## Información de contacto
 * Email: 8il.andre@gmail.com
 * LinkedIn: [andresgalvancutinella](https://www.linkedin.com/in/andresgalvancutinella/)
-* GitHub: [Elhunter05 ](https://github.com/Elhunter05/)
+* GitHub: [AndresGalvan05 ](https://github.com/AndresGalvan05/)
 
 ## Tareas realizadas
 * Creación de la estructura de la API según el modelo MVC, implementando controladores, repositorios, servicios y entidades
